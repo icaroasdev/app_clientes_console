@@ -1,7 +1,9 @@
+use crate::tela::operacoes_basicas::{esperar, limpar_tela};
 use crate::tela::*;
 
 pub fn mostra_menu() {
     loop {
+        limpar_tela();
         println!(
             "\
             ========= Menu ===========\n\
@@ -15,6 +17,7 @@ pub fn mostra_menu() {
         );
 
         let opcao: i32 = ler::ler_dados_int();
+        limpar_tela();
         match opcao {
             1 => println!("Cadastrar Cl"),
             2 => println!("Opção 2"),
@@ -27,7 +30,8 @@ pub fn mostra_menu() {
             _ => println!("Opção inválida"),
         }
 
-        println!("Digite Enter para continuar...");
-        ler::ler_dados();
+        // println!("Digite Enter para continuar...");
+        // ler::ler_dados();
+        esperar(2)
     }
 }

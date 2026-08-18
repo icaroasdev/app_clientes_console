@@ -1,4 +1,4 @@
-use std::io::{self, Read};
+use std::io;
 
 pub fn ler_dados() -> String {
     let mut dados: String = String::new();
